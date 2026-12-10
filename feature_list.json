@@ -1,134 +1,186 @@
-[
+{
+  "schema_version": 2,
+  "project": "Leafly",
+  "features": [
     {
-        "id": "onboarding-first-plant",
-        "title": "Onboarding y añadir la primera planta",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 1,
-        "spec": "features/01-onboarding-first-plant.feature"
+      "id": "onboarding-first-plant",
+      "title": "Onboarding y añadir la primera planta",
+      "spec": "features/01-onboarding-first-plant.feature",
+      "status": "done",
+      "priority": 1,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     },
     {
-        "id": "plant-list",
-        "title": "Lista de mis plantas con estado de riego",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 2,
-        "spec": "features/02-plant-list.feature"
+      "id": "plant-list",
+      "title": "Lista de mis plantas con estado de riego",
+      "spec": "features/02-plant-list.feature",
+      "status": "done",
+      "priority": 2,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     },
     {
-        "id": "plant-detail",
-        "title": "Detalle de planta + marcar como regada",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 3,
-        "spec": "features/03-plant-detail.feature"
+      "id": "plant-detail",
+      "title": "Detalle de planta + marcar como regada",
+      "spec": "features/03-plant-detail.feature",
+      "status": "done",
+      "priority": 3,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     },
     {
-        "id": "watering-reminders",
-        "title": "Recordatorios locales de riego",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 4,
-        "spec": "features/04-watering-reminders.feature"
+      "id": "watering-reminders",
+      "title": "Recordatorios locales de riego",
+      "spec": "features/04-watering-reminders.feature",
+      "status": "done",
+      "priority": 4,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     },
     {
-        "id": "add-plant-photo",
-        "title": "Añadir planta con foto (cámara o galería)",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 5,
-        "spec": "features/05-add-plant-photo.feature"
+      "id": "add-plant-photo",
+      "title": "Añadir planta con foto (cámara o galería)",
+      "spec": "features/05-add-plant-photo.feature",
+      "status": "done",
+      "priority": 5,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     },
     {
-        "id": "plant-photo-history",
-        "title": "Historial visual de fotos de la planta",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 6,
-        "spec": "features/06-plant-photo-history.feature"
+      "id": "plant-photo-history",
+      "title": "Historial visual de fotos de la planta",
+      "spec": "features/06-plant-photo-history.feature",
+      "status": "done",
+      "priority": 6,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     },
     {
-        "id": "empty-states-polish",
-        "title": "Estados vacíos y de error calmados",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 7,
-        "spec": "features/07-empty-states-polish.feature"
+      "id": "empty-states-polish",
+      "title": "Estados vacíos y de error calmados",
+      "spec": "features/07-empty-states-polish.feature",
+      "status": "done",
+      "priority": 7,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     },
     {
-        "id": "plant-search-filter",
-        "title": "Buscar y filtrar plantas por nombre y estado de riego",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 8,
-        "spec": "features/08-plant-search-filter.feature"
+      "id": "plant-search-filter",
+      "title": "Buscar y filtrar plantas por nombre y estado de riego",
+      "spec": "features/08-plant-search-filter.feature",
+      "status": "done",
+      "priority": 8,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     },
     {
-        "id": "settings-notifications",
-        "title": "Ajustes de notificaciones de riego",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 9,
-        "spec": "features/09-settings-notifications.feature"
+      "id": "settings-notifications",
+      "title": "Ajustes de notificaciones de riego",
+      "spec": "features/09-settings-notifications.feature",
+      "status": "done",
+      "priority": 9,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     },
     {
-        "id": "edit-plant",
-        "title": "Editar planta (nombre, tipo y foto)",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 10,
-        "spec": "features/10-edit-plant.feature"
+      "id": "edit-plant",
+      "title": "Editar planta (nombre, tipo y foto)",
+      "spec": "features/10-edit-plant.feature",
+      "status": "done",
+      "priority": 10,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     },
     {
-        "id": "delete-plant",
-        "title": "Eliminar planta con confirmación calmada",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 11,
-        "spec": "features/11-delete-plant.feature"
+      "id": "delete-plant",
+      "title": "Eliminar planta con confirmación calmada",
+      "spec": "features/11-delete-plant.feature",
+      "status": "done",
+      "priority": 11,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     },
     {
-        "id": "watering-log",
-        "title": "Historial de riegos por planta",
-        "status": "done",
-        "platforms": [
-            "ios",
-            "android"
-        ],
-        "priority": 12,
-        "spec": "features/12-watering-log.feature"
+      "id": "watering-log",
+      "title": "Historial de riegos por planta",
+      "spec": "features/12-watering-log.feature",
+      "status": "done",
+      "priority": 12,
+      "platforms": {
+        "ios": "done",
+        "android": "done"
+      },
+      "gate": {
+        "legacy": true
+      },
+      "verified": true
     }
-]
+  ]
+}

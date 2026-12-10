@@ -1,0 +1,29 @@
+# Code owners: reviews are requested automatically and, with branch protection ("Require review from Code Owners"),
+# required. Replace the placeholders with your real teams. The last matching pattern wins.
+
+# Default owner
+*                         @raulferrer-ai
+
+# Platform code
+/ios/                     @raulferrer-ai
+/android/                 @raulferrer-ai
+
+# The harness is the control system: changes to it need an explicit decision
+/AGENTS.md                @raulferrer-ai
+/ios/AGENTS.md            @raulferrer-ai
+/android/AGENTS.md        @raulferrer-ai
+/harness.env              @raulferrer-ai
+/scripts/                 @raulferrer-ai
+/.agents/                 @raulferrer-ai
+/.claude/                 @raulferrer-ai
+/.codex/                  @raulferrer-ai
+/.cursor/                 @raulferrer-ai
+/.opencode/               @raulferrer-ai
+/.github/                 @raulferrer-ai
+/docs/decisions/          @raulferrer-ai
+
+# Security and compliance documents
+/SECURITY.md              @raulferrer-ai
+/docs/security.md         @raulferrer-ai
+/docs/privacy-compliance.md @raulferrer-ai
+/docs/ai-governance.md    @raulferrer-ai
