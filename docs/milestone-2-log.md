@@ -23,3 +23,7 @@ Limits: n=1 per arm. This finds failures; it does not prove an advantage.
 ## Friction log
 | When | What happened | Fix (rule / spec / test) |
 | --- | --- | --- |
+| Migration | Validator crashed with a Python traceback on the legacy array board instead of saying "run import-legacy" | Template improvement: friendly error |
+| Migration | Validator required POSIX sh for every script; Leafly's gate needs bash | Template: BASH_SCRIPTS declaration (merged) |
+| ...otras filas que ya añadiste... | | |
+| CI, first run | Leafly's own scripts (verify-feature.sh, init.sh, selftest-gate.sh) assumed the v1 board (a list) and broke on the v2 board (an object); init.sh also looked for status "pending" while v2 uses "planned" | Scripts accept both formats. Lesson: after changing a shared data format, run EVERY consumer locally (init.sh, selftest, gate), not only the new validator |
