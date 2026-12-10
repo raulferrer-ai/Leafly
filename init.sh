@@ -171,7 +171,11 @@ try:
     with open("feature_list.json", "r", encoding="utf-8") as f:
         features = json.load(f)
 
-    pending = [f for f in features if f.get("status") == "pending"]
+    # Acepta el tablero v1 (lista) y el v2 (objeto con "features").
+    if isinstance(features, dict):
+        features = features.get("features", [])
+
+    pending = [f for f in features if f.get("status") in ("pending", "planned")]
     in_progress = [f for f in features if f.get("status") == "in_progress"]
     done = [f for f in features if f.get("status") == "done"]
 

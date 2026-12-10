@@ -132,6 +132,14 @@ except (OSError, ValueError) as exc:
     sys.stderr.write("feature_list.json ilegible o JSON inválido: %s\n" % exc)
     sys.exit(1)
 
+# Acepta el formato v1 (lista) y el v2 (objeto con "features" y platforms como diccionario).
+if isinstance(features, dict):
+    features = features.get("features")
+if isinstance(features, list):
+    for feat in features:
+        if isinstance(feat, dict) and isinstance(feat.get("platforms"), dict):
+            feat["platforms"] = sorted(feat["platforms"])
+
 if not isinstance(features, list) or not features:
     sys.stderr.write("feature_list.json debe ser una lista no vacía\n")
     sys.exit(1)

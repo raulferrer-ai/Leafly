@@ -24,6 +24,7 @@ FAILN=0
 FID="$(python3 -c "
 import json
 d = json.load(open('$ROOT/feature_list.json'))
+d = d['features'] if isinstance(d, dict) else d
 print(next((f['id'] for f in d if f['status'] == 'done'), d[0]['id']))
 ")"
 IOS_PROJECT_DIR="$(make -s -C "$ROOT" print-IOS_PROJECT)"
@@ -137,9 +138,10 @@ mutate_board() { # mutate_board <python-statement sobre d (lista)>
   python3 - "$1" "$R/feature_list.json" <<'PY'
 import json, sys
 stmt, path = sys.argv[1], sys.argv[2]
-d = json.load(open(path))
+raw = json.load(open(path))
+d = raw["features"] if isinstance(raw, dict) else raw
 exec(stmt)
-json.dump(d, open(path, "w"))
+json.dump(raw, open(path, "w"))
 PY
 }
 
