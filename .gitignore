@@ -26,3 +26,5 @@ ios/**/*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
 # Temporary harness & test logs
 .leafly-logs/
 *.xcresult/
+
+__pycache__/

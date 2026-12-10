@@ -23,8 +23,8 @@ El objetivo es **aprender y documentar harness engineering** aplicado al desarro
 **Artículos**
 
 - [1 — Harness engineering for dual-native mobile](https://raulferrergarcia.com/posts/harness-engineering-for-dual-native-development/harness-engineering-dual-native-mobile/)
-- [2 — From declared done to demonstrated done](URL_ARTICULO_2)
-- [3 — From gate to loop](URL_ARTICULO_3)
+- [2 — From declared done to demonstrated done](https://raulferrergarcia.com/posts/from-declared-done-to-demonstrated-done/from-declared-done-to-demonstrated-done/)
+- 3 — From gate to loop - In progress
 
 ---
 
