@@ -10,7 +10,7 @@
 #   make gate FEATURE=<id>    # dual gate for one feature
 #   make verify               # alias of gate (the gate already runs both sensors)
 
-.PHONY: init check-sim sensor-ios sensor-android sensors gate verify help
+.PHONY: init check-sim sensor-ios sensor-android sensors gate verify help validate-harness scan-secrets doctor test-harness status simulators clean-ide
 
 # ---------------------------------------------------------------
 # ÚNICA fuente de verdad de la configuración iOS.
@@ -91,3 +91,27 @@ endif
 # execute every test twice.
 verify: gate
 	@echo "✓ verify path green — still do dual checklist, then mark done by hand"
+
+# --- mobile-ai-harness v2.1 targets ---
+validate-harness:
+	python3 scripts/validate-harness.py
+	python3 .agents/hooks/check-contract-size.py
+	python3 scripts/scan-secrets.py
+
+scan-secrets:
+	python3 scripts/scan-secrets.py
+
+doctor:
+	sh scripts/doctor.sh
+
+test-harness:
+	python3 -m unittest discover -s scripts/tests -v
+
+status:
+	python3 scripts/feature.py status
+
+simulators:
+	xcrun simctl list devices available
+
+clean-ide:
+	find . -path ./.git -prune -o \( -name '*.xcuserstate' -o -name '.DS_Store' -o -name 'Thumbs.db' \) -exec rm -f {} +
